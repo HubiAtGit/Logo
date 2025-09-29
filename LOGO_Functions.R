@@ -1,5 +1,5 @@
 ## ----setup, include=FALSE-----------------------------------------------------------------------------------------
-knitr::opts_chunk$set(echo = TRUE)
+k<nitr::opts_chunk$set(echo = TRUE)
 library(tidyverse)
 library(magick)
 library(here)
@@ -731,4 +731,4 @@ run_LOGO <- function(string) {
   run_prompt(string)
 }
 
-
+run_LOGO("CS SP [-pi/5] [-Sin(PI/2)/2] sPc [black]")
